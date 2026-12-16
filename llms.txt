@@ -42,6 +42,11 @@ ST8 AI работает на рынках России, ОАЭ и Турции. 
 - Интеграция ИИ-агентов с R-Keeper: https://st8-ai.ru/integraciya-r-keeper.html
 - Голосовой робот и ReMarked: https://st8-ai.ru/integraciya-remarked.html
 - Интеграция ИИ-агентов с 1С: https://st8-ai.ru/integraciya-1s.html
+- ИИ-администратор для ресторана: https://st8-ai.ru/ii-administrator-dlya-restorana.html
+- ИИ-администратор для клиники: https://st8-ai.ru/ii-administrator-dlya-kliniki.html
+- ИИ-администратор для салона красоты: https://st8-ai.ru/ii-administrator-dlya-salona-krasoty.html
+- Голосовой робот и ИИ-агенты для отелей: https://st8-ai.ru/ii-dlya-oteley.html
+- ИИ для закупок и прогноза спроса: https://st8-ai.ru/ii-dlya-zakupok.html
 - ИИ для ресторанов и HoReCa: https://st8-ai.ru/horeca.html
 - Автоматизация бизнес-процессов с ИИ: https://st8-ai.ru/avtomatizaciya-biznes-processov-ii.html
 - Производство: https://st8-ai.ru/proizvodstvo.html
