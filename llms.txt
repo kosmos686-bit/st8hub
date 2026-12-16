@@ -36,6 +36,8 @@ ST8 AI работает на рынках России, ОАЭ и Турции. 
 ## Страницы на русском
 
 - Главная: https://st8-ai.ru/
+- Голосовой робот для бизнеса: https://st8-ai.ru/golosovoy-robot-dlya-biznesa.html
+- ИИ-агенты для бизнеса, разработка и внедрение: https://st8-ai.ru/ii-agenty-dlya-biznesa.html
 - ИИ для ресторанов и HoReCa: https://st8-ai.ru/horeca.html
 - Автоматизация бизнес-процессов с ИИ: https://st8-ai.ru/avtomatizaciya-biznes-processov-ii.html
 - Производство: https://st8-ai.ru/proizvodstvo.html
