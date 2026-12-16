@@ -16,6 +16,10 @@ on:
       - 'legal.html'
       - 'golosovoy-robot-dlya-biznesa.html'
       - 'ii-agenty-dlya-biznesa.html'
+      - 'integraciya-iiko.html'
+      - 'integraciya-r-keeper.html'
+      - 'integraciya-remarked.html'
+      - 'integraciya-1s.html'
       - 'sitemap.xml'
       - 'robots.txt'
       - 'llms.txt'
@@ -46,7 +50,7 @@ jobs:
       - name: Stage only st8-ai.ru site files
         run: |
           mkdir -p site-deploy
-          cp index.html horeca.html proizvodstvo.html retail.html logistika.html ofisy.html avtomatizaciya-biznes-processov-ii.html about.html legal.html golosovoy-robot-dlya-biznesa.html ii-agenty-dlya-biznesa.html site-deploy/
+          cp index.html horeca.html proizvodstvo.html retail.html logistika.html ofisy.html avtomatizaciya-biznes-processov-ii.html about.html legal.html golosovoy-robot-dlya-biznesa.html ii-agenty-dlya-biznesa.html integraciya-iiko.html integraciya-r-keeper.html integraciya-remarked.html integraciya-1s.html site-deploy/
           cp sitemap.xml robots.txt llms.txt .htaccess site-deploy/
           cp favicon.ico favicon-16x16.png favicon-32x32.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png site-deploy/
           cp bb8bb3a9f908bd5a07d884c189d70b87.txt og-image.jpg site-deploy/

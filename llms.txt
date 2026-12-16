@@ -38,6 +38,10 @@ ST8 AI работает на рынках России, ОАЭ и Турции. 
 - Главная: https://st8-ai.ru/
 - Голосовой робот для бизнеса: https://st8-ai.ru/golosovoy-robot-dlya-biznesa.html
 - ИИ-агенты для бизнеса, разработка и внедрение: https://st8-ai.ru/ii-agenty-dlya-biznesa.html
+- Интеграция ИИ-агентов с iiko: https://st8-ai.ru/integraciya-iiko.html
+- Интеграция ИИ-агентов с R-Keeper: https://st8-ai.ru/integraciya-r-keeper.html
+- Голосовой робот и ReMarked: https://st8-ai.ru/integraciya-remarked.html
+- Интеграция ИИ-агентов с 1С: https://st8-ai.ru/integraciya-1s.html
 - ИИ для ресторанов и HoReCa: https://st8-ai.ru/horeca.html
 - Автоматизация бизнес-процессов с ИИ: https://st8-ai.ru/avtomatizaciya-biznes-processov-ii.html
 - Производство: https://st8-ai.ru/proizvodstvo.html
@@ -46,6 +50,9 @@ ST8 AI работает на рынках России, ОАЭ и Турции. 
 - Офисы и УК: https://st8-ai.ru/ofisy.html
 - Кейсы: https://st8-ai.ru/cases/
 - Блог: https://st8-ai.ru/blog/
+- Пропущенные звонки в ресторане: как посчитать потерянные брони: https://st8-ai.ru/blog/propushchennye-zvonki-v-restorane.html
+- Голосовой робот или администратор: https://st8-ai.ru/blog/golosovoy-robot-ili-administrator.html
+- Как подключить голосового робота к своему номеру: https://st8-ai.ru/blog/kak-podklyuchit-golosovogo-robota-k-nomeru.html
 - О компании: https://st8-ai.ru/about.html
 
 ## Контакты
