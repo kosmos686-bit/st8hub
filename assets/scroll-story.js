@@ -157,8 +157,13 @@
       kick: I18N.kick || 'Отрасль',
       title: big.querySelector('h3').textContent,
       text: big.querySelector('p').textContent,
-      rows: Array.prototype.map.call(big.querySelectorAll('.ss-row span'), function (s) { return [s.lastChild.textContent.trim(), s.querySelector('b').textContent]; }).concat([[ I18N.main || 'Главный показатель', big.querySelector('.ss-num').textContent ]]),
-      foot: I18N.foot || '* Результаты приведены по конкретным проектам и не являются гарантией одинакового результата для другого бизнеса.',
+      rows: (function () {
+        var rows = Array.prototype.map.call(big.querySelectorAll('.ss-row span'), function (s) { return [s.lastChild.textContent.trim(), s.querySelector('b').textContent]; });
+        var num = big.querySelector('.ss-num');
+        if (num) rows.push([ I18N.main || 'Главный показатель', num.textContent ]);
+        return rows;
+      })(),
+      foot: big.querySelector('.ss-num, .ss-row') ? (I18N.foot || '* Результаты приведены по конкретным проектам и не являются гарантией одинакового результата для другого бизнеса.') : '',
       lead: (I18N.lead || 'Интересует автоматизация: ') + big.querySelector('h3').textContent
     };
   }
