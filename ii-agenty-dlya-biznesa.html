@@ -385,6 +385,7 @@ const WEB3FORMS_KEY="97c53ebb-40b7-4389-ad3c-09d8fc6f6fdc";
 const EUR_RATE=100;
 var __roiState={};
     function openLeadForm(context) {
+      document.getElementById('leadForm').dataset.plan = ['basic','business','enterprise','roi'].includes(context) ? context : 'general';
       var modal = document.getElementById('leadFormModal');
       var form = document.getElementById('leadForm');
       form.reset();
@@ -441,6 +442,8 @@ var __roiState={};
       btn.dataset.sending = 'true';
       btn.disabled = true;
       var formData = new FormData(document.getElementById('leadForm'));
+      formData.set('st8page', location.pathname);
+      formData.set('st8plan', document.getElementById('leadForm').dataset.plan || 'general');
       formData.append('access_key', WEB3FORMS_KEY);
       fetch('https://api.web3forms.com/submit', {
         method: 'POST',

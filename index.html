@@ -1987,6 +1987,7 @@
     // a plan key ('basic' | 'business' | 'enterprise') prefills which tariff the visitor is interested in;
     // no argument opens a blank form.
     function openLeadForm(context) {
+      document.getElementById('leadForm').dataset.plan = ['basic','business','enterprise','roi'].includes(context) ? context : 'general';
       var modal = document.getElementById('leadFormModal');
       var form = document.getElementById('leadForm');
       form.reset();
@@ -2043,6 +2044,8 @@
       btn.dataset.sending = 'true';
       btn.disabled = true;
       var formData = new FormData(document.getElementById('leadForm'));
+      formData.set('st8page', location.pathname);
+      formData.set('st8plan', document.getElementById('leadForm').dataset.plan || 'general');
       formData.append('access_key', WEB3FORMS_KEY);
       fetch('https://api.web3forms.com/submit', {
         method: 'POST',
