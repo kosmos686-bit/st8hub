@@ -41,6 +41,10 @@ on:
       - '.github/workflows/deploy-st8-ai-ru.yml'
   workflow_dispatch:
 
+concurrency:
+  group: deploy-st8-ai-ru
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest

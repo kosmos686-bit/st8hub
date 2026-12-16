@@ -89,7 +89,6 @@
 
       ym(112836376, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
-  <noscript><div><img loading="lazy" src="https://mc.yandex.ru/watch/112836376" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVRCB166N"></script>
@@ -108,6 +107,7 @@
 </style>
 </head>
 <body>
+  <noscript><div><img loading="lazy" src="https://mc.yandex.ru/watch/112836376" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <header class="topbar">
     <nav class="navbar">
       <a href="/" class="logo">
@@ -232,7 +232,7 @@
 
   <script>
     function setLang(lang) {
-      if (lang !== 'ru') { location.href = '/en/blog/'; return; }
+      if (lang !== 'ru') { var mk = localStorage.getItem('st8-market'); location.href = mk === 'ae' ? '/ae/blog/' : (mk === 'tr' ? '/tr/blog/' : '/en/blog/'); return; }
       document.documentElement.lang = lang;
       document.querySelectorAll('.lang-btn').forEach(function(btn) {
         btn.classList.toggle('active',
@@ -318,7 +318,7 @@
           <label style="display:flex;align-items:flex-start;gap:10px;margin-bottom:20px;cursor:pointer">
             <input type="checkbox" id="leadConsent" name="consent" value="accepted" required onchange="document.getElementById('leadSubmitBtn').disabled = !this.checked" style="margin-top:3px;width:16px;height:16px;flex-shrink:0;accent-color:var(--gold)">
             <span style="font-size:12px;color:var(--gray-400);line-height:1.5">
-              <span data-lang="ru">Оставляя заявку, вы соглашаетесь на обработку указанных вами персональных данных (имя, номер телефона) оператором ST8 AI в целях обработки заявки и связи с вами, в соответствии с 152-ФЗ «О персональных данных». Данные не передаются третьим лицам без вашего согласия и не используются в иных целях.</span>
+              <span data-lang="ru">Оставляя заявку, вы соглашаетесь на обработку указанных вами персональных данных (имя, номер телефона) оператором ST8 AI в целях обработки заявки и связи с вами, в соответствии с 152-ФЗ «О персональных данных». Заявка доставляется на почту ST8 AI через сервис отправки форм Web3Forms. Иным третьим лицам данные не передаются и в иных целях не используются.</span>
               
             </span>
           </label>
@@ -441,5 +441,6 @@ if(location.hash==='#lead-form')openLeadForm();
  document.addEventListener('click',function(event){var link=event.target.closest('a[href]');if(link && link.getAttribute('href')==='#lead-form'){event.preventDefault();event.stopImmediatePropagation();openLeadForm();}},true);
 </script>
 <script>document.addEventListener('keydown',function(e){var modal=document.getElementById('leadFormModal');if(e.key!=='Tab'||modal.style.display!=='flex')return;var items=Array.from(modal.querySelectorAll('a[href],button:not([disabled]),input:not([type="hidden"]),textarea')).filter(function(el){return el.getClientRects().length;});var first=items[0],last=items[items.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}});</script>
+<script src="/assets/lead-form-fix.js?v=20261216" defer></script>
 </body>
 </html>

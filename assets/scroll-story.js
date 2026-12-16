@@ -118,7 +118,7 @@
     window.addEventListener('pointercancel', function () { sx = null; });
     scenes[1].addEventListener('click', function (e) {
       if (dragged || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-      if (e.target.closest('a, button, .ss-dots, .ss-more')) return;
+      if (e.target.closest('a, button, .ss-dots, .ss-more, .ss-sh.ss-click')) return;
       e.stopPropagation(); e.preventDefault(); goTo(selectedIndex() + 1);
     }, true);
     scenes[1].addEventListener('click', function (e) { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
