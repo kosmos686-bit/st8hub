@@ -55,6 +55,8 @@ ST8 AI работает на рынках России, ОАЭ и Турции. 
 - Офисы и УК: https://st8-ai.ru/ofisy.html
 - Кейсы: https://st8-ai.ru/cases/
 - Блог: https://st8-ai.ru/blog/
+- Сколько стоит голосовой робот для ресторана: из чего складывается цена: https://st8-ai.ru/blog/skolko-stoit-golosovoy-robot-dlya-restorana.html
+- Пилот ИИ для бизнеса: как запустить и проверить результат: https://st8-ai.ru/blog/kak-zapustit-pilot-ii.html
 - Пропущенные звонки в ресторане: как посчитать потерянные брони: https://st8-ai.ru/blog/propushchennye-zvonki-v-restorane.html
 - Голосовой робот или администратор: https://st8-ai.ru/blog/golosovoy-robot-ili-administrator.html
 - Как подключить голосового робота к своему номеру: https://st8-ai.ru/blog/kak-podklyuchit-golosovogo-robota-k-nomeru.html
