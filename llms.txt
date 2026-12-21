@@ -12,6 +12,8 @@
 
 ## Примеры
 
+- [Salone Pasta Bar — голосовой ИИ-хостес](https://st8-ai.ru/cases/salone-pasta-bar.html): сценарий звонка, критерии проверки перед приёмкой и статус проекта.
+
 - [Salone Pasta Bar — проектирование и прототип ИИ-хостес](https://workspace.ru/cases/salone-pasta-bar-proektirovanie-i-prototip-ii-hostes/): публичное описание сценария пилота с виртуальной АТС и ReMarked. Не подтверждает промышленный запуск или рост числа бронирований.
 - [Другие кейсы на сайте ST8 AI](https://st8-ai.ru/cases/): объём и стадия работы указаны на страницах проектов.
 
