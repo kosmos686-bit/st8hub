@@ -89,10 +89,14 @@
   </url>
   <url>
     <loc>https://st8-ai.ru/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://st8-ai.ru/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://st8-ai.ru/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://st8-ai.ru/blog/" />
+  </url>
+  <url>
+    <loc>https://st8-ai.ru/blog/ii-administrator-dlya-kliniki-chto-on-beret-na-sebya.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://st8-ai.ru/blog/kak-ii-stavit-bron-po-telefonu-v-iiko.html</loc>
