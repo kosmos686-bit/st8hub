@@ -41,6 +41,7 @@
 - Офисы и УК: https://st8-ai.ru/ofisy.html
 - Кейсы: https://st8-ai.ru/cases/
 - Блог: https://st8-ai.ru/blog/
+- Маркировка звонков: что изменилось для бизнеса: https://st8-ai.ru/blog/markirovka-zvonkov-chto-izmenilos-dlya-biznesa.html
 - Нужно ли говорить клиенту, что отвечает робот: https://st8-ai.ru/blog/nuzhno-li-govorit-klientu-chto-otvechaet-robot.html
 - Запись разговоров и 152-ФЗ: что нужно знать бизнесу: https://st8-ai.ru/blog/zapis-razgovorov-i-152-fz-chto-nuzhno-znat-biznesu.html
 - ИИ-администратор для салона красоты: что он делает: https://st8-ai.ru/blog/ii-administrator-dlya-salona-krasoty-chto-on-delaet.html

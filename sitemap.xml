@@ -89,10 +89,14 @@
   </url>
   <url>
     <loc>https://st8-ai.ru/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://st8-ai.ru/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://st8-ai.ru/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://st8-ai.ru/blog/" />
+  </url>
+  <url>
+    <loc>https://st8-ai.ru/blog/markirovka-zvonkov-chto-izmenilos-dlya-biznesa.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://st8-ai.ru/blog/nuzhno-li-govorit-klientu-chto-otvechaet-robot.html</loc>
